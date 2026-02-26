@@ -1,0 +1,5 @@
+{
+  "name": "Lumberjack Duo",
+  "description": "A cooperative 2D multiplayer tree-cutting simulator where players work together to manage a forest.",
+  "requestFramePermissions": []
+}
